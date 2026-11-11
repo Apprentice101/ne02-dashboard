@@ -1,8 +1,8 @@
 {
   "version": "1",
-  "dataAsOf": "2026-11-04",
-  "updatedAt": "2026-11-04T11:47:04.319Z",
-  "exportedAt": "2026-11-04T11:51:35.610Z",
+  "dataAsOf": "2026-11-11",
+  "updatedAt": "2026-11-11T11:38:11.852Z",
+  "exportedAt": "2026-11-11T11:44:42.416Z",
   "districtCode": "NE-02",
   "data": {
     "DISTRICT": {
@@ -88,7 +88,7 @@
         "sourceType": "official-state",
         "hierarchyLevel": 1,
         "dateAccessed": "2026-06-11",
-        "lastVerified": "2026-11-04",
+        "lastVerified": "2026-11-11",
         "confidence": "high"
       },
       "src-ne-sos-register": {
@@ -175,7 +175,7 @@
         "sourceType": "secondary",
         "hierarchyLevel": 4,
         "dateAccessed": "2026-06-11",
-        "lastVerified": "2026-11-04",
+        "lastVerified": "2026-11-11",
         "confidence": "high"
       },
       "src-ne-public-media": {
@@ -1570,17 +1570,17 @@
       }
     ],
     "LAST_REFRESH": {
-      "id": "run-2026-11-04-ne02-auto",
-      "startedAt": "2026-11-04T11:47:02.990Z",
-      "completedAt": "2026-11-04T11:47:04.319Z",
+      "id": "run-2026-11-11-ne02-auto",
+      "startedAt": "2026-11-11T11:38:10.910Z",
+      "completedAt": "2026-11-11T11:38:11.852Z",
       "triggerType": "scheduled",
-      "sourcesChecked": 15,
+      "sourcesChecked": 13,
       "updatesCreated": 0,
       "conflictsCreated": 0,
       "errors": [],
-      "summary": "Automated refresh completed 2026-11-04 for NE-02. Sources checked: 15. LLM verifications: 6. 2 lastVerified bumps on unchanged sources."
+      "summary": "Automated refresh completed 2026-11-11 for NE-02. Sources checked: 13. LLM verifications: 3. 2 lastVerified bumps on unchanged sources."
     },
-    "NEXT_REFRESH_AT": "2026-11-11T11:47:04.319Z",
+    "NEXT_REFRESH_AT": "2026-11-18T11:38:11.852Z",
     "WEEKLY_REPORT": {
       "id": "wr-ne02-2026-w24",
       "periodStart": "2026-06-08",
